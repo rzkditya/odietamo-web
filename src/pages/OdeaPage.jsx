@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faInstagram, faThreads } from "@fortawesome/free-brands-svg-icons";
-import odeaBG from "../assets/Odea/Odea BG.svg";
+import odeaBG from "../assets/Odea/Bar BG.JPG";
 import { Link } from "react-router-dom";
 import { odeaMenuList } from "../datas/OdeaMenu.js";
 import Card from "../components/MenuCard.jsx";
@@ -29,8 +29,10 @@ const OdeaPage = () => {
   return (
     <>
       <div
-        style={{ backgroundImage: `url(${odeaBG})` }}
-        className="flex flex-col w-full min-h-dvh px-6 pt-0 justify-center items-center bg-cover bg-center gap-2 text-main outline-main overflow-x-hidden overflow-y-scroll"
+        style={{
+          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${odeaBG})`,
+        }}
+        className="flex flex-col w-full min-h-svh px-6 pt-0 justify-center items-center bg-cover bg-center gap-2 text-main outline-main overflow-x-hidden overflow-y-scroll"
       >
         <div className="flex flex-col w-full h-full justify-center items-center gap-2 md:gap-4">
           <header className="fixed top-0 w-full bg-odea-main/40">
@@ -80,8 +82,6 @@ const OdeaPage = () => {
           </section>
         </div>
       </div>
-
-      <FeedbackForm bgImage={odeaBG} toEmail="odietamo.coffee@gmail.com" />
     </>
   );
 };

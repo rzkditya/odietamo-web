@@ -34,9 +34,9 @@ const FeedbackForm = ({ bgImage, toEmail }) => {
   return (
     <div
       style={{
-        backgroundImage: `url(${bgImage})`,
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${bgImage})`,
       }}
-      className="flex flex-col justify-center items-center bg-cover bg-center w-full h-dvh gap-16 overflow-x-clip"
+      className="flex flex-col justify-center items-center bg-cover bg-center w-full h-svh gap-16 overflow-x-clip"
     >
       <h1 className="text-4xl font-bold text-white">Feedback</h1>
 

@@ -47,7 +47,7 @@ function Card({ type, item }) {
     );
   } else {
     return (
-      <section className="flex flex-col w-full md:w-1/3 min-h-110 px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-odea-main/40 rounded-2xl">
+      <section className="flex flex-col w-full md:w-1/3 min-h-110 px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-white/10 backdrop-blur-sm rounded-2xl">
         <div className="flex justify-center items-center w-35 object-contain mb-2">
           <img src={tiramisu} alt="Tiramisu Image" />
         </div>

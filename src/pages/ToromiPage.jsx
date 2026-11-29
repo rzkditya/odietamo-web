@@ -11,7 +11,7 @@ import {
   faChevronRight,
 } from "@fortawesome/free-solid-svg-icons";
 
-const ToromiPage = () => {
+const ToromiPage = ({ className }) => {
   var menuOption = "w-40 p-2 text-md border-1 rounded-md";
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -32,7 +32,7 @@ const ToromiPage = () => {
         style={{
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${toromiBG})`,
         }}
-        className="flex flex-col w-full min-h-dvh px-6 pt-0 justify-center items-center bg-cover bg-center gap-2 text-main outline-main overflow-x-hidden overflow-y-auto"
+        className={`flex flex-col w-full min-h-dvh px-6 pt-0 justify-center items-center bg-cover bg-center gap-2 text-main outline-main overflow-x-hidden ${className}`}
       >
         <header className="fixed top-0 w-full bg-toromi-main/40">
           <Link to="/">
@@ -118,8 +118,6 @@ const ToromiPage = () => {
           </a>
         </section>
       </div>
-
-      <FeedbackForm bgImage={toromiBG} toEmail="toromi.suitsu@gmail.com" />
     </>
   );
 };

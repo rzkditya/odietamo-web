@@ -1,7 +1,7 @@
 import React, { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 
-const FeedbackForm = ({ bgImage, toEmail }) => {
+const FeedbackForm = ({ bgImage, toEmail, className }) => {
   const inputStyle =
     "w-74 py-2 px-4 text-white border border-white rounded-3xl mb-2 focus:ring-2 focus:ring-red-300 focus:ring-offset-2 focus:ring-offset-black/40";
 
@@ -36,7 +36,7 @@ const FeedbackForm = ({ bgImage, toEmail }) => {
       style={{
         backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${bgImage})`,
       }}
-      className="flex flex-col justify-center items-center bg-cover bg-center w-full h-svh gap-16 overflow-x-clip"
+      className={`flex flex-col justify-center items-center bg-cover bg-center w-full min-h-dvh gap-16 overflow-x-clip ${className}`}
     >
       <h1 className="text-4xl font-bold text-white">Feedback</h1>
 

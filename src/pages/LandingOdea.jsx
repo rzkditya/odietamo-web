@@ -20,18 +20,13 @@ const LandingOdea = () => {
   }
 
   return (
-    <div className="snap-y snap-mandatory overflow-y-scroll">
+    <div className="h-screen snap-y snap-mandatory overflow-y-scroll">
       <div
         style={{
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${odeaBG})`,
         }}
-        className="snap-start flex flex-col w-full min-h-svh justify-start items-start bg-cover bg-center p-8"
+        className="snap-start flex flex-col w-full min-h-dvh justify-start items-start bg-cover bg-center p-8"
       >
-        {/*
-      <div className="flex flex-col items-center gap-4 hidden">
-        <img src={odeaLogo} alt="Logo Odea" />
-        <p className="text-main">Redirecting to menu. . .</p>
-      </div>*/}
         <div className="row-span-4">
           <div className="flex w-fit text-[0.55rem] text-amber-50 uppercase rounded-xl bg-gray-800/40 px-4 py-2">
             Odi Et Amo · Slow Bar & Bottled Craft
@@ -51,13 +46,13 @@ const LandingOdea = () => {
           <div className="grid grid-cols-2 gap-4 mt-4">
             <button
               onClick={() => navigate("/odeaMenu")}
-              className="rounded-full bg-odea-main/50 outline-1 outline-odea-main hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
+              className="rounded-full bg-odea-main/20 outline-1 backdrop-blur-sm outline-odea-main hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
             >
               Explore Menu
             </button>
             <button
               onClick={() => navigate("/odeaAbout")}
-              className="rounded-full bg-white/50 outline-1 outline-white hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
+              className="rounded-full bg-white/20 outline-1 backdrop-blur-sm outline-white hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
             >
               Our Story
             </button>
@@ -69,7 +64,7 @@ const LandingOdea = () => {
             alt="Odea"
             className="w-2/3 aspect-[4/5] object-cover rounded-xl"
           ></img>
-          <div className="absolute flex flex-col justify-center items-center w-2/4 h-fit -bottom-10 right-0 p-2 bg-black/40 outline-1 outline-white/20 rounded-xl">
+          <div className="absolute flex flex-col justify-center items-center w-2/4 h-fit -bottom-10 right-0 p-2 bg-black/20 backdrop-blur-sm outline-1 outline-white/20 rounded-xl">
             <div className="flex self-start">
               {[...Array(5)].map((_, i) => (
                 <span key={i} className="text-yellow-500 text-lg">

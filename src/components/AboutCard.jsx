@@ -1,0 +1,13 @@
+import React from "react";
+
+const AboutCard = ({ className, children }) => {
+  return (
+    <div
+      className={`w-full h-fit p-2 bg-white/20 backdrop-blur-sm outline-1 outline-white rounded-lg text-[8px] ${className}`}
+    >
+      {children}
+    </div>
+  );
+};
+
+export default AboutCard;

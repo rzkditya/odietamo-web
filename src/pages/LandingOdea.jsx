@@ -1,10 +1,10 @@
 import { useEffect } from "react";
-import odeaBG from "../assets/Odea/Bar BG.JPG";
-import odeaLogo from "../assets/Odea/Odea Logo.svg";
+import odeaBG from "../assets/Odea/Odea BG.JPG";
 import productPic from "../assets/Odea/Product 1.JPG";
 import { useNavigate } from "react-router-dom";
 import OdeaPage from "./OdeaPage";
 import FeedbackForm from "../components/FeedbackForm.jsx";
+import OdeaAbout from "./OdeaAbout.jsx";
 
 const LandingOdea = () => {
   {
@@ -79,6 +79,7 @@ const LandingOdea = () => {
           </div>
         </div>
       </div>
+      <OdeaAbout className="snap-start" />
       <OdeaPage className="snap-start" />
       <FeedbackForm
         className="snap-start"

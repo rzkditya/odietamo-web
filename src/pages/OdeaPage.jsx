@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faInstagram, faThreads } from "@fortawesome/free-brands-svg-icons";
-import odeaBG from "../assets/Odea/Bar BG.JPG";
+import odeaBG from "../assets/Odea/Odea BG.JPG";
 import { Link } from "react-router-dom";
 import { odeaMenuList } from "../datas/OdeaMenu.js";
 import Card from "../components/MenuCard.jsx";

@@ -4,9 +4,10 @@ import AboutCard from "../components/AboutCard.jsx";
 import about1 from "../assets/Toromi/About 1.jpg";
 import about2 from "../assets/Toromi/About 2.jpeg";
 
-const ToromiAbout = ({ className }) => {
+const ToromiAbout = ({ id, className }) => {
   return (
     <div
+      id={id}
       style={{
         backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${toromiBG})`,
       }}

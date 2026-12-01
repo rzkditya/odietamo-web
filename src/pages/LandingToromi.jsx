@@ -6,17 +6,12 @@ import FeedbackForm from "../components/FeedbackForm.jsx";
 import ToromiAbout from "./ToromiAbout.jsx";
 
 const LandingToromi = () => {
-  {
-    /*
-  const navigate = useNavigate();
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      navigate("/toromiMenu");
-    }, 3000);
-
-    return () => clearTimeout(timer);
-  }, [navigate]); */
-  }
+  const scrollToSection = (sectionId) => {
+    const section = document.getElementById(sectionId);
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   return (
     <div className="h-screen snap-y snap-mandatory overflow-y-scroll">
@@ -42,13 +37,13 @@ const LandingToromi = () => {
           </p>
           <div className="grid grid-cols-2 gap-4 mt-4">
             <button
-              onClick={() => navigate("/toromiMenu")}
+              onClick={() => scrollToSection("toromi-menu")}
               className="rounded-full bg-toromi-main/20 backdrop-blur-sm outline-1 outline-toromi-main hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
             >
               Explore Menu
             </button>
             <button
-              onClick={() => navigate("/toromiAbout")}
+              onClick={() => scrollToSection("toromi-about")}
               className="rounded-full bg-white/20 backdrop-blur-sm outline-1 outline-white hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
             >
               Our Story
@@ -59,7 +54,7 @@ const LandingToromi = () => {
           <img
             src={toromiBG}
             alt="Tiramisu"
-            className="w-2/3 aspect-[4/5] object-cover rounded-xl"
+            className="w-2/3 aspect-4/5 object-cover rounded-xl"
           ></img>
           <div className="absolute flex flex-col justify-center items-center w-2/4 h-fit -bottom-10 right-0 p-2 bg-black/20 backdrop-blur-sm outline-1 outline-white/20 rounded-xl gap-2">
             <div className="flex self-start">
@@ -76,8 +71,8 @@ const LandingToromi = () => {
           </div>
         </div>
       </div>
-      <ToromiAbout className="snap-start" />
-      <ToromiPage className="snap-start" />
+      <ToromiAbout id="toromi-about" className="snap-start" />
+      <ToromiPage id="toromi-menu" className="snap-start" />
 
       <FeedbackForm
         bgImage={toromiBG}

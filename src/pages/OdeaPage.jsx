@@ -9,9 +9,8 @@ import {
   faChevronLeft,
   faChevronRight,
 } from "@fortawesome/free-solid-svg-icons";
-import FeedbackForm from "../components/FeedbackForm.jsx";
 
-const OdeaPage = ({ className }) => {
+const OdeaPage = ({ id, className }) => {
   var menuOption = "w-40 p-2 text-md border-1 rounded-md";
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -28,6 +27,7 @@ const OdeaPage = ({ className }) => {
 
   return (
     <div
+      id={id}
       style={{
         backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${odeaBG})`,
       }}

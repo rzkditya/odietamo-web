@@ -10,7 +10,7 @@ import {
   faChevronRight,
 } from "@fortawesome/free-solid-svg-icons";
 
-const ToromiPage = ({ className }) => {
+const ToromiPage = ({ id, className }) => {
   var menuOption = "w-40 p-2 text-md border-1 rounded-md";
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -28,6 +28,7 @@ const ToromiPage = ({ className }) => {
   return (
     <>
       <div
+        id={id}
         style={{
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${toromiBG})`,
         }}

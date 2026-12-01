@@ -1,6 +1,5 @@
 import { faHeart } from "@fortawesome/free-regular-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import tiramisu from "../assets/Toromi/Tiramisu.svg";
 
 function Card({ type, item }) {
   if (type === "toromi") {

@@ -4,9 +4,10 @@ import AboutCard from "../components/AboutCard";
 import about1 from "../assets/Odea/About 1.JPG";
 import about2 from "../assets/Odea/About 2.JPG";
 
-const OdeaAbout = ({ className }) => {
+const OdeaAbout = ({ id, className }) => {
   return (
     <div
+      id={id}
       style={{
         backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${odeaBG})`,
       }}

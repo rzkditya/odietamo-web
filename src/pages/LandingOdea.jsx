@@ -1,23 +1,16 @@
-import { useEffect } from "react";
 import odeaBG from "../assets/Odea/Odea BG.JPG";
 import productPic from "../assets/Odea/Product 1.JPG";
-import { useNavigate } from "react-router-dom";
 import OdeaPage from "./OdeaPage";
 import FeedbackForm from "../components/FeedbackForm.jsx";
 import OdeaAbout from "./OdeaAbout.jsx";
 
 const LandingOdea = () => {
-  {
-    /*
-  const navigate = useNavigate();
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      navigate("/toromiMenu");
-    }, 3000);
-
-    return () => clearTimeout(timer);
-  }, [navigate]); */
-  }
+  const scrollToSection = (sectionId) => {
+    const section = document.getElementById(sectionId);
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+  };
 
   return (
     <div className="h-screen snap-y snap-mandatory overflow-y-scroll">
@@ -45,13 +38,13 @@ const LandingOdea = () => {
           </p>
           <div className="grid grid-cols-2 gap-4 mt-4">
             <button
-              onClick={() => navigate("/odeaMenu")}
+              onClick={() => scrollToSection("odea-menu")}
               className="rounded-full bg-odea-main/20 outline-1 backdrop-blur-sm outline-odea-main hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
             >
               Explore Menu
             </button>
             <button
-              onClick={() => navigate("/odeaAbout")}
+              onClick={() => scrollToSection("odea-about")}
               className="rounded-full bg-white/20 outline-1 backdrop-blur-sm outline-white hover:bg-amber-600 text-amber-50 font-bold py-2 px-4"
             >
               Our Story
@@ -79,8 +72,8 @@ const LandingOdea = () => {
           </div>
         </div>
       </div>
-      <OdeaAbout className="snap-start" />
-      <OdeaPage className="snap-start" />
+      <OdeaAbout id="odea-about" className="snap-start" />
+      <OdeaPage id="odea-menu" className="snap-start" />
       <FeedbackForm
         className="snap-start"
         bgImage={odeaBG}

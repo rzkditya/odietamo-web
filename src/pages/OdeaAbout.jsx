@@ -1,6 +1,8 @@
 import { useEffect } from "react";
 import odeaBG from "../assets/Odea/Odea BG.JPG";
 import AboutCard from "../components/AboutCard";
+import about1 from "../assets/Odea/About 1.JPG";
+import about2 from "../assets/Odea/About 2.JPG";
 
 const OdeaAbout = ({ className }) => {
   return (
@@ -26,7 +28,7 @@ const OdeaAbout = ({ className }) => {
         </AboutCard>
         <div className="relative min-h-full col-span-3">
           <img
-            src={odeaBG}
+            src={about1}
             alt=""
             className="absolute w-full h-full object-cover"
           />
@@ -51,7 +53,7 @@ const OdeaAbout = ({ className }) => {
       <div className="grid grid-cols-5 h-auto justify-center items-stretch gap-4">
         <div className="relative min-h-full col-span-2">
           <img
-            src={odeaBG}
+            src={about2}
             alt=""
             className="absolute w-full h-full object-cover"
           />

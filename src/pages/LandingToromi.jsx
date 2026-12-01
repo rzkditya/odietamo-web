@@ -1,9 +1,9 @@
 import { useEffect } from "react";
-import tiramisuBG from "../assets/Toromi/Tiramisu BG.png";
-import toromiBG from "../assets/Toromi/Toromi BG.svg";
+import toromiBG from "../assets/Toromi/Toromi BG.png";
 import { useNavigate } from "react-router-dom";
 import ToromiPage from "./ToromiPage";
 import FeedbackForm from "../components/FeedbackForm.jsx";
+import ToromiAbout from "./ToromiAbout.jsx";
 
 const LandingToromi = () => {
   {
@@ -22,7 +22,7 @@ const LandingToromi = () => {
     <div className="h-screen snap-y snap-mandatory overflow-y-scroll">
       <div
         style={{
-          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${tiramisuBG})`,
+          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${toromiBG})`,
         }}
         className="flex flex-col w-full min-h-dvh justify-start items-start bg-cover bg-center p-8 snap-start"
       >
@@ -57,7 +57,7 @@ const LandingToromi = () => {
         </div>
         <div className="relative flex justify-center items-center w-full h-full mt-8">
           <img
-            src={tiramisuBG}
+            src={toromiBG}
             alt="Tiramisu"
             className="w-2/3 aspect-[4/5] object-cover rounded-xl"
           ></img>
@@ -76,6 +76,7 @@ const LandingToromi = () => {
           </div>
         </div>
       </div>
+      <ToromiAbout className="snap-start" />
       <ToromiPage className="snap-start" />
 
       <FeedbackForm

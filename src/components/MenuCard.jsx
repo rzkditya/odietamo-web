@@ -5,7 +5,7 @@ import tiramisu from "../assets/Toromi/Tiramisu.svg";
 function Card({ type, item }) {
   if (type === "toromi") {
     return (
-      <section className="flex flex-col w-full md:w-1/3 h-fit px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-toromi-main/40 rounded-2xl">
+      <section className="flex flex-col w-full md:w-1/3 h-fit px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-white/10 backdrop-blur-sm rounded-2xl">
         <div className="flex justify-center items-center w-40 md:w-80 object-contain mb-2">
           <img src={item.image} alt="Tiramisu Image" />
         </div>
@@ -48,8 +48,8 @@ function Card({ type, item }) {
   } else {
     return (
       <section className="flex flex-col w-full md:w-1/3 min-h-110 px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-white/10 backdrop-blur-sm rounded-2xl">
-        <div className="flex justify-center items-center w-35 object-contain mb-2">
-          <img src={tiramisu} alt="Tiramisu Image" />
+        <div className="flex justify-center items-center w-35 object-contain my-2">
+          <img src={item.image} alt="Product Image" />
         </div>
 
         <div className="flex flex-col w-full justify-start items-start tracking-tight mb-2">

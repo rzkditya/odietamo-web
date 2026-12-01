@@ -8,6 +8,7 @@ export const odeaMenuList = [
     intensity: "Medium",
     priceS: "18.000",
     priceL: "65.000",
+    image: new URL("../assets/Odea/OdeaS.png", import.meta.url).href,
   },
   {
     id: 2,
@@ -18,6 +19,7 @@ export const odeaMenuList = [
     intensity: "Bold",
     priceS: "18.000",
     priceL: "65.000",
+    image: new URL("../assets/Odea/Caramel.png", import.meta.url).href,
   },
   {
     id: 3,
@@ -28,6 +30,7 @@ export const odeaMenuList = [
     intensity: "Bold",
     priceS: "18.000",
     priceL: "65.000",
+    image: new URL("../assets/Odea/Aren.png", import.meta.url).href,
   },
   {
     id: 4,
@@ -38,6 +41,7 @@ export const odeaMenuList = [
     intensity: "Light",
     priceS: "18.000",
     priceL: "65.000",
+    image: new URL("../assets/Odea/VanillaB.png", import.meta.url).href,
   },
   {
     id: 5,

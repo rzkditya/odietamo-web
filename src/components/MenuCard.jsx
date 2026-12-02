@@ -6,7 +6,7 @@ function Card({ type, item }) {
     return (
       <section className="flex flex-col w-full md:w-1/3 h-fit px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-white/10 backdrop-blur-sm rounded-2xl">
         <div className="flex justify-center items-center w-40 md:w-80 object-contain mb-2">
-          <img src={item.image} alt="Tiramisu Image" />
+          <img src={item.image} loading="lazy" alt="Tiramisu Image" />
         </div>
 
         <div className="flex flex-col w-full justify-start items-start tracking-tight mb-2">
@@ -26,15 +26,24 @@ function Card({ type, item }) {
           <div className="flex flex-col gap-1">
             <div>
               <div className="text-xs">SWEETNESS</div>
-              <div className="text-xs font-bold"> {item.sweetness}</div>
+              <div className="text-xs md:text-base font-bold">
+                {" "}
+                {item.sweetness}
+              </div>
             </div>
             <div>
               <div className="text-xs">COFFEE INTENSITY</div>
-              <div className="text-xs font-bold"> {item.intensity}</div>
+              <div className="text-xs md:text-base font-bold">
+                {" "}
+                {item.intensity}
+              </div>
             </div>
             <div>
               <div className="text-xs ">INGREDIENTS</div>
-              <div className="text-xs font-bold"> {item.ingredients}</div>
+              <div className="text-xs md:text-base   font-bold">
+                {" "}
+                {item.ingredients}
+              </div>
             </div>
           </div>
         </div>
@@ -47,8 +56,8 @@ function Card({ type, item }) {
   } else {
     return (
       <section className="flex flex-col w-full md:w-1/3 min-h-110 px-6 pb-4 justify-baseline items-center mt-8 mb-2 bg-white/10 backdrop-blur-sm rounded-2xl">
-        <div className="flex justify-center items-center w-35 object-contain my-2">
-          <img src={item.image} alt="Product Image" />
+        <div className="flex justify-center items-center w-30 md:w-60 object-contain my-2">
+          <img src={item.image} loading="lazy" alt="Product Image" />
         </div>
 
         <div className="flex flex-col w-full justify-start items-start tracking-tight mb-2">

@@ -2,7 +2,7 @@ export const odeaMenuList = [
   {
     id: 1,
     name: "Odea Latte",
-    desc: "Rich, velvety espresso and creamy milk elevated with our exclusive house-made signature syrup. Smooth, balanced, and uniquely Odea in every single sip.",
+    desc: "Smooth, balanced, and uniquely Odea in every single sip.",
     creaminess: "Creamy",
     sweetness: "Sweet",
     intensity: "Medium",
@@ -13,7 +13,7 @@ export const odeaMenuList = [
   {
     id: 2,
     name: "Caramel Latte",
-    desc: "Bold espresso blended with creamy milk and our rich, house-made caramel syrup. A sweet and comforting classic crafted to enjoy straight from the bottle.",
+    desc: "A sweet and comforting classic crafted to enjoy straight from the bottle.",
     creaminess: "Balanced",
     sweetness: "Balanced",
     intensity: "Bold",
@@ -24,7 +24,7 @@ export const odeaMenuList = [
   {
     id: 3,
     name: "Aren Latte",
-    desc: "Smooth espresso paired with creamy milk and authentic, caramelized Indonesian palm sugar. Earthy, fragrant, and naturally sweet with a rich local twist.",
+    desc: "Earthy, fragrant, and naturally sweet with a rich local twist.",
     creaminess: "Balanced",
     sweetness: "Balanced",
     intensity: "Bold",
@@ -35,7 +35,7 @@ export const odeaMenuList = [
   {
     id: 4,
     name: "Vanilla Butter Latte",
-    desc: "A bold fusion of rich espresso, silky milk, sweet vanilla, and a distinct savory touch of salted butter. Uniquely balanced between sweet and salty for a smooth, indulgent finish.",
+    desc: "Uniquely balanced between sweet and salty for a smooth, indulgent finish.",
     creaminess: "Creamy",
     sweetness: "Balanced",
     intensity: "Light",
@@ -46,7 +46,7 @@ export const odeaMenuList = [
   {
     id: 5,
     name: "Americano",
-    desc: "Crafted from 100% Arabica espresso shots topped with water for a crisp, clean finish. Smooth, aromatic, and bold without the harsh bitterness, pure coffee perfection.",
+    desc: "Smooth, aromatic, and bold without the harsh bitterness, pure coffee perfection.",
     creaminess: "-",
     sweetness: "Hint of Sweetness",
     intensity: "Bold",
@@ -56,7 +56,7 @@ export const odeaMenuList = [
   {
     id: 6,
     name: "Odea Milk Tea",
-    desc: "Brewed from carefully selected premium oolong tea leaves and blended with creamy milk. Roasted, floral, and refreshingly smooth with a lingering aromatic finish.",
+    desc: "Roasted, floral, and refreshingly smooth with a lingering aromatic finish.",
     creaminess: "Balanced",
     sweetness: "Light",
     intensity: "Bold",
@@ -66,7 +66,7 @@ export const odeaMenuList = [
   {
     id: 7,
     name: "Jasmine Milk Tea",
-    desc: "Delicate green tea with fragrant jasmine blossoms and mixed with silky milk. Light, floral, and soothingly sweet for an effortless daily refresh.",
+    desc: "Light, floral, and soothingly sweet for an effortless daily refresh.",
     creaminess: "Balanced",
     sweetness: "Sweet",
     intensity: "Light",

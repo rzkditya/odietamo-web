@@ -5,7 +5,7 @@ import HomeBG from "../assets/Home BG.png";
 
 const Home = () => {
   var layout =
-    "flex justify-evenly items-center w-64 h-64 p-4 bg-black/40 rounded-full focus:scale-125";
+    "flex justify-evenly items-center w-64 h-64 p-4 bg-black/40 rounded-full";
 
   return (
     <>
@@ -19,6 +19,7 @@ const Home = () => {
           <div id="Odi Et Amo Home" className={`${layout}`}>
             <img
               src={odeaLogo}
+              loading="lazy"
               alt=""
               className="aspect-4/5 object-contain scale-80"
             />
@@ -31,6 +32,7 @@ const Home = () => {
           <div id="Toromi Home" className={`${layout} `}>
             <img
               src={toromiLogo}
+              loading="lazy"
               alt=""
               className="aspect-4/5 object-contain scale-125"
             />

@@ -1,6 +1,5 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faInstagram, faThreads } from "@fortawesome/free-brands-svg-icons";
-import toromiBG from "../assets/Toromi/Toromi BG.png";
 import { Link } from "react-router-dom";
 import MenuCard from "../components/MenuCard.jsx";
 import { toromiMenuList } from "../datas/OdeaMenu.js";
@@ -26,60 +25,55 @@ const ToromiPage = ({ id, className }) => {
   };
 
   return (
-    <>
-      <div
-        id={id}
-        style={{
-          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${toromiBG})`,
-        }}
-        className={`flex flex-col w-full min-h-dvh px-6 pt-0 justify-center items-center bg-cover bg-center gap-2 text-main outline-main overflow-x-hidden ${className}`}
-      >
-        <header className="fixed top-0 w-full bg-toromi-main/40">
-          <Link to="/">
-            <h1 className="text-lg text-center text-black/25 tracking-[0.2em]">
-              TOROMI SUITSU
-            </h1>
-          </Link>
-        </header>
-        <div className="relative flex justify-center gap-4 w-full">
-          <MenuCard type="toromi" item={toromiMenuList[currentIndex]} />
-          <button
-            onClick={handlePrev}
-            className="absolute left-2 md:left-[36%] top-[20%] md:top-[30%] md:scale-150 text-white"
-          >
-            <FontAwesomeIcon icon={faChevronLeft} size="2x" />
-          </button>
-          <button
-            onClick={handleNext}
-            className="absolute right-2 md:right-[36%] top-[20%] md:top-[30%] md:scale-150 text-white"
-          >
-            <FontAwesomeIcon icon={faChevronRight} size="2x" />
-          </button>
-        </div>
-
-        <section className="flex flex-col gap-2 md:gap-4 mb-2">
-          <a href="https://wa.me/628977708767?text=Halo!%20Saya%20mau%20pesan%20tiramisu:%0A%0A%E2%80%A2%20Pesanan:%0A%E2%80%A2%20Nama:%0A%E2%80%A2%20Alamat%20/%20Takeaway:%0A%E2%80%A2%20Jam%20Pengambilan/Kirim:%0A%0AMohon%20konfirmasi%20total%20biayanya%20ya,%20terima%20kasih!">
-            <button
-              className={`${menuOption}`}
-              onClick={() => alert("Redirecting to WhatsApp...")}
-            >
-              Order
-            </button>
-          </a>
-          <button className={`${menuOption}`} onClick={() => alert("2")}>
-            Event Package
-          </button>
-        </section>
-        <section className="flex p-2 gap-2 bg-white/30 rounded-2xl">
-          <a href="http://instagram.com/toromi.suitsu">
-            <FontAwesomeIcon icon={faInstagram} size="xl" />
-          </a>
-          <a href="http://threads.com/toromi.suitsu">
-            <FontAwesomeIcon icon={faThreads} size="xl" />
-          </a>
-        </section>
+    <div
+      id={id}
+      className={`flex flex-col w-full min-h-dvh px-6 pt-0 justify-center items-center gap-2 text-main outline-main overflow-x-hidden ${className}`}
+    >
+      <header className="fixed top-0 w-full bg-toromi-main/40 z-100">
+        <Link to="/">
+          <h1 className="text-lg text-center text-black/25 tracking-[0.2em]">
+            TOROMI SUITSU
+          </h1>
+        </Link>
+      </header>
+      <div className="relative flex justify-center gap-4 w-full">
+        <MenuCard type="toromi" item={toromiMenuList[currentIndex]} />
+        <button
+          onClick={handlePrev}
+          className="absolute left-2 md:left-[36%] top-[20%] md:top-[30%] md:scale-150 text-white"
+        >
+          <FontAwesomeIcon icon={faChevronLeft} size="2x" />
+        </button>
+        <button
+          onClick={handleNext}
+          className="absolute right-2 md:right-[36%] top-[20%] md:top-[30%] md:scale-150 text-white"
+        >
+          <FontAwesomeIcon icon={faChevronRight} size="2x" />
+        </button>
       </div>
-    </>
+
+      <section className="flex flex-col gap-2 md:gap-4 mb-2">
+        <a href="https://wa.me/628977708767?text=Halo!%20Saya%20mau%20pesan%20tiramisu:%0A%0A%E2%80%A2%20Pesanan:%0A%E2%80%A2%20Nama:%0A%E2%80%A2%20Alamat%20/%20Takeaway:%0A%E2%80%A2%20Jam%20Pengambilan/Kirim:%0A%0AMohon%20konfirmasi%20total%20biayanya%20ya,%20terima%20kasih!">
+          <button
+            className={`${menuOption}`}
+            onClick={() => alert("Redirecting to WhatsApp...")}
+          >
+            Order
+          </button>
+        </a>
+        <button className={`${menuOption}`} onClick={() => alert("2")}>
+          Event Package
+        </button>
+      </section>
+      <section className="flex p-2 gap-2 bg-white/30 rounded-2xl">
+        <a href="http://instagram.com/toromi.suitsu">
+          <FontAwesomeIcon icon={faInstagram} size="xl" />
+        </a>
+        <a href="http://threads.com/toromi.suitsu">
+          <FontAwesomeIcon icon={faThreads} size="xl" />
+        </a>
+      </section>
+    </div>
   );
 };
 

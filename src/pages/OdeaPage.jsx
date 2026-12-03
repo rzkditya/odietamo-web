@@ -27,7 +27,7 @@ const OdeaPage = ({ id, className }) => {
   return (
     <div
       id={id}
-      className={`flex flex-col w-full min-h-dvh pt-0 justify-center items-center gap-2 text-main outline-main ${className}`}
+      className={`flex flex-col w-full h-dvh pt-0 justify-center items-center gap-2 text-main outline-main ${className}`}
     >
       <header className="fixed top-0 w-full bg-odea-main/20 backdrop-blur-md z-100">
         <Link to="/">

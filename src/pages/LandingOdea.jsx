@@ -3,6 +3,7 @@ import productPic from "../assets/Odea/Product 1.JPG";
 import OdeaPage from "./OdeaPage";
 import FeedbackForm from "../components/FeedbackForm.jsx";
 import OdeaAbout from "./OdeaAbout.jsx";
+import coffeeVid from "../assets/Odea/Coffee-Vid.mp4";
 
 const LandingOdea = () => {
   const scrollToSection = (sectionId) => {
@@ -13,14 +14,14 @@ const LandingOdea = () => {
   };
 
   return (
-    <div className="h-screen snap-y snap-mandatory overflow-y-scroll">
+    <div className="h-dvh snap-y snap-mandatory overflow-y-scroll">
       <div
         style={{
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${odeaBG})`,
         }}
-        className="flex flex-col w-full min-h-dvh justify-center items-center px-4 bg-cover bg-center snap-start"
+        className="flex flex-col w-full min-h-dvh justify-center items-center px-4 bg-cover bg-center snap-start "
       >
-        <div className="flex flex-col w-full md:w-1/3 min-h-dvh justify-center items-center md:gap-4">
+        <div className="flex flex-col w-full md:w-1/3 h-dvh justify-center items-center md:gap-4">
           <div className="row-span-4">
             <div className="flex w-fit text-[0.55rem] text-amber-50 uppercase rounded-xl bg-gray-800/40 px-4 py-2">
               Odi Et Amo · Slow Bar & Bottled Craft
@@ -53,33 +54,31 @@ const LandingOdea = () => {
             </div>
           </div>
           <div className="relative flex justify-center items-center w-full mt-4 md:mt-0">
-            <img
-              src={productPic}
-              loading="lazy"
-              alt="Odea"
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
               className="w-3/5 aspect-4/5 rounded-2xl object-cover"
-            ></img>
-            <div className="absolute flex flex-col justify-center items-center w-2/4 h-fit -bottom-10 right-0 p-2 bg-black/20 backdrop-blur-sm outline-1 outline-white/20 rounded-xl">
-              <div className="flex self-start">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="text-yellow-500 text-lg">
-                    ★
-                  </span>
-                ))}
-              </div>
-
+            >
+              <source src={coffeeVid} type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div className="absolute flex flex-col justify-start items-start w-3/4 h-fit -bottom-8 right-0 px-4 py-2 bg-black/40 backdrop-blur-sm outline-1 outline-white/20 rounded-xl">
               <p className="text-amber-50 text-xs">
-                Yang ini oke nian, ini beneran Tiramisu.
+                Terimakasih odi et amooo 🙏🫡🫡 Kopi nya on point banget bang,
+                sepupu ku ampe debat ada yg demen odea, ada yg demen caramel
+                😌wkwkwkwk
+                <br />
+                <span className="font-bold mt-2 block">
+                  - Review by @adrntr_
+                </span>
               </p>
             </div>
           </div>
         </div>
-        <OdeaAbout id="odea-about" className="snap-start" />
-        <OdeaPage id="odea-menu" className="snap-start" />
-        <FeedbackForm
-          className="snap-start"
-          toEmail="odietamo.coffee@gmail.com"
-        />
+        <OdeaAbout id="odea-about" className="snap-start " />
+        <OdeaPage id="odea-menu" className="snap-start " />
       </div>
     </div>
   );

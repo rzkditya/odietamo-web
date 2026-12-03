@@ -13,7 +13,7 @@ const LandingToromi = () => {
   };
 
   return (
-    <div className="h-screen snap-y snap-mandatory overflow-y-scroll">
+    <div className="h-dvh snap-y snap-mandatory overflow-y-scroll">
       <div
         style={{
           backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${toromiBG})`,
@@ -62,27 +62,21 @@ const LandingToromi = () => {
               <source src={tiramisuVid} type="video/mp4" />
               Your browser does not support the video tag.
             </video>
-            <div className="absolute flex flex-col justify-center items-center w-2/4 h-fit -bottom-10 right-0 p-2 bg-black/20 backdrop-blur-sm outline-1 outline-white/20 rounded-xl gap-2">
-              <div className="flex self-start">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="text-yellow-500 text-lg">
-                    ★
-                  </span>
-                ))}
-              </div>
-
+            <div className="absolute flex flex-col justify-start items-start w-3/4 h-fit -bottom-10 right-0 p-2 bg-black/40 backdrop-blur-sm outline-1 outline-white/20 rounded-xl">
               <p className="text-amber-50 text-xs">
-                Yang ini oke nian, ini beneran Tiramisu.
+                Ak sbnnrny kurang suka tiramisu kakk, tp yg iniii enakkk bgttt
+                kyk enaknya tuh ENAKK BGTT (ak jd suka tiramisuu krna ini tuh
+                ENAK BGTT BGT BGT)
+                <br />
+                <span className="font-bold mt-2 block">
+                  - Review by @seollyaa_
+                </span>
               </p>
             </div>
           </div>
         </div>
         <ToromiAbout id="toromi-about" className="snap-start" />
-        <ToromiPage id="toromi-menu" className="snap-start" />
-        <FeedbackForm
-          toEmail="toromi.suitsu@gmail.com"
-          className="snap-start"
-        />
+        <ToromiPage id="toromi-menu" className="snap-center" />
       </div>
     </div>
   );

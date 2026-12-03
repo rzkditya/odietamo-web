@@ -6,7 +6,7 @@ const OdeaAbout = ({ id, className }) => {
   return (
     <div
       id={id}
-      className={`flex w-full min-h-dvh justify-center items-center text-main outline-main ${className}`}
+      className={`flex w-full h-dvh justify-center items-center text-main outline-main ${className}`}
     >
       <div className="flex flex-col w-full md:w-2/4 min-h-dvh justify-center items-center gap-2 md:gap-4">
         <div className="grid grid-cols-7 h-auto justify-center items-stretch gap-4">
